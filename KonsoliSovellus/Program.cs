@@ -1,4 +1,4 @@
-﻿using Microsoft.Data.SqlClient;
+﻿using Microsoft.Data.SqlClient; //versio 7.1
 using System.Net.Mail;
 
 // Muodostetaan yhteysosoite SQL Serveriin SqlConnectionStringBuilder-luokan avulla.
